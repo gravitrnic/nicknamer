@@ -18,6 +18,5 @@ fn main() {
     };
 
     let nicks = nicknames(&name);
-    // Join with commas like JS Array.join(',')
     println!("{}", nicks.join(","));
 }

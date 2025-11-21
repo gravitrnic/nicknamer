@@ -4,6 +4,10 @@ version = "0.1.0"
 edition = "2024"
 license = "MIT OR Apache-2.0"
 build = "build.rs"
+homepage = "https://github.com/gravitrnic/nicknamer"
+repository = "https://github.com/gravitrnic/nicknamer"
+readme = "README.md"
+description = "A tool for generating alternate names."
 
 [dependencies]
 once_cell = "1"
